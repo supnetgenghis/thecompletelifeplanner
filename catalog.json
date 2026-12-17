@@ -1,0 +1,777 @@
+{
+ "products": [
+  {
+   "id": "93be9f12-58be-44b0-bb8a-530f0c34257f",
+   "slug": "student-edition",
+   "name": "Student Edition",
+   "tagline": "For classes, exams and everything in between",
+   "shortDescription": "A fully linked 2027 planner with a 17-page academic system, productivity tools, wellness and finance pages.",
+   "description": "The Student Edition brings your whole school year into one calm, organised planner. Every day of 2027 is already dated, and every tab, date and week is linked, so you can jump from a deadline on your monthly calendar to that day in one tap.\n\nAlongside the full calendar system, you get a complete academic planner — class schedule, assignment and exam trackers, laboratory requirements, a practical examination tracker, grades, study logs and a semester review — plus productivity, health and finance pages for the rest of student life.",
+   "categoryLabel": "Students",
+   "audience": "University and professional-school students, including nursing and medical students, who want classes, exams, labs and study time in one planner.",
+   "priceCentavos": 14900,
+   "pageCount": 665,
+   "fileFormat": "PDF (2 files: Champagne + Mauve)",
+   "orientation": "A4 portrait",
+   "compatibleApps": [
+    "Goodnotes (recommended)",
+    "Other PDF annotation apps that support internal links"
+   ],
+   "devices": "iPad or tablet with a compatible PDF annotation app. The file also opens on phones and computers for viewing.",
+   "features": [
+    "17-page academic planner: classes, assignments, exams, labs, practical exams, grades",
+    "365 dated daily pages with academic and personal task lists",
+    "53 weekly spreads with assignments-due and upcoming-exam tables",
+    "Productivity system: task lists, Eisenhower matrix, Pomodoro and focus trackers",
+    "18,436 internal links — tap to jump anywhere",
+    "Both colourways included: Champagne and Mauve"
+   ],
+   "contents": [
+    {
+     "items": [
+      "Cover, welcome letter and how-to-use guide",
+      "Goodnotes setup page",
+      "Dashboard linking to every section",
+      "Two-page clickable table of contents",
+      "Personal information, important contacts and important dates",
+      "2027 year at a glance with every date linked",
+      "Quick access to all 53 weeks"
+     ],
+     "title": "Getting started (12 pages)"
+    },
+    {
+     "items": [
+      "2027 annual calendar (31 × 12 year planner)",
+      "Vision board",
+      "Yearly goals across 8 life areas",
+      "Life priorities",
+      "Major milestones by quarter",
+      "Important events",
+      "50-item bucket list",
+      "Yearly habit goals",
+      "Year-end reflection"
+     ],
+     "title": "Yearly planning (10 pages)"
+    },
+    {
+     "items": [
+      "12 months × 7 pages: month opener with a seasonal quote, calendar, overview (goals, priorities, deadlines, events), habit tracker, expense overview, notes & brain dump, monthly reflection",
+      "53 weekly spreads (Monday start): week overview + schedule & review",
+      "365 dated daily pages: intention, top 3 priorities, 6 am–10 pm schedule, task lists, meals & water, movement, gratitude, reflection, notes"
+     ],
+     "title": "Monthly, weekly & daily (556 pages)"
+    },
+    {
+     "items": [
+      "Academic calendar, class schedule, subject overview, professor information",
+      "Assignment, examination and laboratory requirement trackers",
+      "Practical examination tracker",
+      "Grades tracker, study timetable, study session log, reading tracker",
+      "Lecture notes log, group project tracker, research & presentation planner",
+      "Academic goals and semester review"
+     ],
+     "title": "Academic planner (18 pages)"
+    },
+    {
+     "items": [
+      "Master task list, priority matrix and Eisenhower matrix",
+      "Project planner and brain dump",
+      "Pomodoro tracker, time-blocking template, focus session tracker",
+      "Distraction log and weekly productivity review"
+     ],
+     "title": "Productivity system (11 pages)"
+    },
+    {
+     "items": [
+      "Wellness overview, workout planner, gym log, exercise tracker",
+      "Body measurement and weight trackers (optional)",
+      "Sleep tracker, water intake tracker, meal planning",
+      "Weekly wellness review and monthly health reflection"
+     ],
+     "title": "Health & fitness (12 pages, all optional)"
+    },
+    {
+     "items": [
+      "Financial overview and monthly budget",
+      "Income and expense trackers",
+      "Savings goals, purchase wishlist, subscription tracker",
+      "Financial review and yearly savings overview",
+      "Totals are written by hand — nothing calculates automatically"
+     ],
+     "title": "Financial planner (10 pages)"
+    },
+    {
+     "items": [
+      "Lined, grid, dot-grid and blank paper",
+      "Cornell notes and meeting notes",
+      "Lecture notes",
+      "Brain dump and free-form journal pages",
+      "Undated weekly and daily planner pages"
+     ],
+     "title": "Notes & journaling (36 pages)"
+    }
+   ],
+   "instructions": "1. Download your two PDF files (Champagne and Mauve) from your download page.\n2. Save them to the Files app on your iPad (or your tablet's files).\n3. In Goodnotes, tap New › Import and choose the planner PDF.\n4. Tap any tab, date or button to jump. If a tap draws instead of jumping, switch to read-only mode, or let your Apple Pencil write and your finger tap.\n5. Keep the original files saved somewhere safe so you can re-import a fresh copy any time.",
+   "coverImage": "/images/products/student-edition/card.webp",
+   "images": [
+    {
+     "id": "07d42fd5-16c6-49ca-b0c4-fcc610eb7c4d",
+     "url": "/images/products/student-edition/card.webp",
+     "alt": "Student Edition: class schedule page in front of the cover, on two tablets",
+     "kind": "cover"
+    },
+    {
+     "id": "042ce4d3-f1ed-4115-8398-be73643b7709",
+     "url": "/images/products/student-edition/cover.webp",
+     "alt": "Student Edition covers in the Champagne and Mauve colourways on two tablets",
+     "kind": "cover"
+    },
+    {
+     "id": "cae8e03a-46f4-4827-8169-90c07a644767",
+     "url": "/images/products/student-edition/device-calendar.webp",
+     "alt": "Student Edition January monthly calendar on a tablet",
+     "kind": "device"
+    },
+    {
+     "id": "f775da22-b02f-4f97-b26f-b40ec14dbd1b",
+     "url": "/images/products/student-edition/device-daily-mauve.webp",
+     "alt": "Student Edition daily page in the Mauve colourway on a tablet",
+     "kind": "device"
+    },
+    {
+     "id": "e03cb964-618a-4e96-94b4-e7673970426e",
+     "url": "/images/products/student-edition/dashboard.webp",
+     "alt": "Student Edition: Dashboard with links to every section",
+     "kind": "page"
+    },
+    {
+     "id": "1826c901-d3a1-49ab-ba17-088b3936a7d3",
+     "url": "/images/products/student-edition/m02-div.webp",
+     "alt": "Student Edition: Month opener with the February quote",
+     "kind": "page"
+    },
+    {
+     "id": "bf988958-22d1-4d64-a7a9-f2f60bdbaa8f",
+     "url": "/images/products/student-edition/m01-ovw.webp",
+     "alt": "Student Edition: Monthly overview: goals, priorities, deadlines and events",
+     "kind": "page"
+    },
+    {
+     "id": "32cad3be-f5bf-4f81-b85e-7c5466f1b3fc",
+     "url": "/images/products/student-edition/w02-a.webp",
+     "alt": "Student Edition: Weekly overview with priorities, tasks and reminders",
+     "kind": "page"
+    },
+    {
+     "id": "19830705-a804-4f6f-b1bd-719df1ef6c08",
+     "url": "/images/products/student-edition/w02-b.webp",
+     "alt": "Student Edition: Weekly schedule and review",
+     "kind": "page"
+    },
+    {
+     "id": "6ba880f8-99d2-4063-968c-49b4b1d6fdd6",
+     "url": "/images/products/student-edition/d2027-01-05.webp",
+     "alt": "Student Edition: Dated daily page for Tuesday, January 5, 2027",
+     "kind": "page"
+    },
+    {
+     "id": "5ed0258f-0229-4348-a4fb-c47bae6447ba",
+     "url": "/images/products/student-edition/ac-schedule.webp",
+     "alt": "Student Edition: Class schedule",
+     "kind": "page"
+    },
+    {
+     "id": "bc3fa8cf-119a-4cdf-827f-18fe260bf714",
+     "url": "/images/products/student-edition/ac-assignments.webp",
+     "alt": "Student Edition: Assignment tracker",
+     "kind": "page"
+    },
+    {
+     "id": "cee04fda-cf75-4515-b805-ab0df764f38c",
+     "url": "/images/products/student-edition/ac-exams.webp",
+     "alt": "Student Edition: Examination tracker",
+     "kind": "page"
+    },
+    {
+     "id": "4027d4f9-205c-4906-a468-ea591a7e2b28",
+     "url": "/images/products/student-edition/ac-grades.webp",
+     "alt": "Student Edition: Grades tracker",
+     "kind": "page"
+    },
+    {
+     "id": "4d610025-8eaa-4dfe-ba6d-976633098800",
+     "url": "/images/products/student-edition/ac-practicals.webp",
+     "alt": "Student Edition: Practical examination tracker",
+     "kind": "page"
+    },
+    {
+     "id": "5b519e62-cad8-4438-993c-c07c785560de",
+     "url": "/images/products/student-edition/n-lecture-1.webp",
+     "alt": "Student Edition: Lecture notes template",
+     "kind": "page"
+    },
+    {
+     "id": "efa68ca3-2ec3-4282-885a-3cb5a883d1f9",
+     "url": "/images/products/student-edition/m01-cal-mauve.webp",
+     "alt": "Student Edition: monthly calendar in the Mauve colourway",
+     "kind": "page"
+    }
+   ],
+   "files": [
+    {
+     "label": "Champagne colourway"
+    },
+    {
+     "label": "Mauve colourway"
+    }
+   ],
+   "isPublished": true,
+   "sortOrder": 1
+  },
+  {
+   "id": "1eb3a9fe-97e3-485d-9b5b-98e5e518420d",
+   "slug": "faith-edition",
+   "name": "Faith Edition",
+   "tagline": "For scripture, prayer and a well-ordered life",
+   "shortDescription": "A fully linked 2027 planner with Bible reading, prayer and sermon pages, plus personal growth, wellness and finance.",
+   "description": "The Faith Edition gives your time with God a home inside your everyday planner. Track your Bible reading book by book, study passages with the S.O.A.P. method, keep a prayer journal and prayer list, and take sermon notes — all in the same linked planner as your calendar, goals and budget.\n\nDaily pages include a \"Prayer & scripture\" list, and each week has space for that week's reading and a prayer list.",
+   "categoryLabel": "Faith",
+   "audience": "Anyone who wants a quiet place for scripture, prayer and gratitude alongside their everyday planning.",
+   "priceCentavos": 14900,
+   "pageCount": 652,
+   "fileFormat": "PDF (2 files: Champagne + Mauve)",
+   "orientation": "A4 portrait",
+   "compatibleApps": [
+    "Goodnotes (recommended)",
+    "Other PDF annotation apps that support internal links"
+   ],
+   "devices": "iPad or tablet with a compatible PDF annotation app. The file also opens on phones and computers for viewing.",
+   "features": [
+    "Bible reading plan: 66 books plus the 7 deuterocanonical books, with chapter counts",
+    "S.O.A.P. scripture study, prayer journal and prayer requests",
+    "Sermon notes, gratitude journal, faith reflections and spiritual goals",
+    "Daily \"Prayer & scripture\" lists and weekly reading & prayer tables",
+    "Personal development section: vision, goals, 30-day habit builder",
+    "18,135 internal links · both colourways included"
+   ],
+   "contents": [
+    {
+     "items": [
+      "Cover, welcome letter and how-to-use guide",
+      "Goodnotes setup page",
+      "Dashboard linking to every section",
+      "Two-page clickable table of contents",
+      "Personal information, important contacts and important dates",
+      "2027 year at a glance with every date linked",
+      "Quick access to all 53 weeks"
+     ],
+     "title": "Getting started (12 pages)"
+    },
+    {
+     "items": [
+      "2027 annual calendar (31 × 12 year planner)",
+      "Vision board",
+      "Yearly goals across 8 life areas",
+      "Life priorities",
+      "Major milestones by quarter",
+      "Important events",
+      "50-item bucket list",
+      "Yearly habit goals",
+      "Year-end reflection"
+     ],
+     "title": "Yearly planning (10 pages)"
+    },
+    {
+     "items": [
+      "12 months × 7 pages: month opener with a seasonal quote, calendar, overview (goals, priorities, deadlines, events), habit tracker, expense overview, notes & brain dump, monthly reflection",
+      "53 weekly spreads (Monday start): week overview + schedule & review",
+      "365 dated daily pages: intention, top 3 priorities, 6 am–10 pm schedule, task lists, meals & water, movement, gratitude, reflection, notes"
+     ],
+     "title": "Monthly, weekly & daily (556 pages)"
+    },
+    {
+     "items": [
+      "Bible reading plan (66 books plus the 7 deuterocanonical books)",
+      "S.O.A.P. scripture study",
+      "Prayer journal and prayer requests",
+      "Gratitude journal (one line a day)",
+      "Sermon notes, faith reflections, spiritual goals"
+     ],
+     "title": "Faith & Bible journaling (9 pages)"
+    },
+    {
+     "items": [
+      "Personal vision, short-term and long-term goals",
+      "30-day habit builder, reading tracker, skills development",
+      "Personal milestones, self-reflection, monthly progress review, lessons learned"
+     ],
+     "title": "Personal development (11 pages)"
+    },
+    {
+     "items": [
+      "Wellness overview, workout planner, gym log, exercise tracker",
+      "Body measurement and weight trackers (optional)",
+      "Sleep tracker, water intake tracker, meal planning",
+      "Weekly wellness review and monthly health reflection"
+     ],
+     "title": "Health & fitness (12 pages, all optional)"
+    },
+    {
+     "items": [
+      "Financial overview and monthly budget",
+      "Income and expense trackers",
+      "Savings goals, purchase wishlist, subscription tracker",
+      "Financial review and yearly savings overview",
+      "Totals are written by hand — nothing calculates automatically"
+     ],
+     "title": "Financial planner (10 pages)"
+    },
+    {
+     "items": [
+      "Lined, grid, dot-grid and blank paper",
+      "Cornell notes and meeting notes",
+      "Brain dump and free-form journal pages",
+      "Undated weekly and daily planner pages"
+     ],
+     "title": "Notes & journaling (32 pages)"
+    }
+   ],
+   "instructions": "1. Download your two PDF files (Champagne and Mauve) from your download page.\n2. Save them to the Files app on your iPad (or your tablet's files).\n3. In Goodnotes, tap New › Import and choose the planner PDF.\n4. Tap any tab, date or button to jump. If a tap draws instead of jumping, switch to read-only mode, or let your Apple Pencil write and your finger tap.\n5. Keep the original files saved somewhere safe so you can re-import a fresh copy any time.",
+   "coverImage": "/images/products/faith-edition/card.webp",
+   "images": [
+    {
+     "id": "b8b66908-22c4-4f92-b59e-035d707d23af",
+     "url": "/images/products/faith-edition/card.webp",
+     "alt": "Faith Edition: prayer journal page in front of the cover, on two tablets",
+     "kind": "cover"
+    },
+    {
+     "id": "99c45c6a-728a-4f72-823a-1a8970ede65f",
+     "url": "/images/products/faith-edition/cover.webp",
+     "alt": "Faith Edition covers in the Champagne and Mauve colourways on two tablets",
+     "kind": "cover"
+    },
+    {
+     "id": "dcfd7da9-b18a-485b-9925-85c54c0bf118",
+     "url": "/images/products/faith-edition/device-calendar.webp",
+     "alt": "Faith Edition January monthly calendar on a tablet",
+     "kind": "device"
+    },
+    {
+     "id": "b344750b-e4ae-4bc5-a672-666e4eacc07d",
+     "url": "/images/products/faith-edition/device-daily-mauve.webp",
+     "alt": "Faith Edition daily page in the Mauve colourway on a tablet",
+     "kind": "device"
+    },
+    {
+     "id": "ecf7580d-b931-4525-b972-9e638a6cf00f",
+     "url": "/images/products/faith-edition/dashboard.webp",
+     "alt": "Faith Edition: Dashboard with links to every section",
+     "kind": "page"
+    },
+    {
+     "id": "689261cc-9dd6-40f3-ab00-24eb88e08144",
+     "url": "/images/products/faith-edition/m02-div.webp",
+     "alt": "Faith Edition: Month opener with the February quote",
+     "kind": "page"
+    },
+    {
+     "id": "e54f8ef4-0c4f-404c-8b02-779d602b5618",
+     "url": "/images/products/faith-edition/m01-ovw.webp",
+     "alt": "Faith Edition: Monthly overview: goals, priorities, deadlines and events",
+     "kind": "page"
+    },
+    {
+     "id": "c4ed18d2-2d68-4d5b-810b-c06f68451239",
+     "url": "/images/products/faith-edition/w02-a.webp",
+     "alt": "Faith Edition: Weekly overview with priorities, tasks and reminders",
+     "kind": "page"
+    },
+    {
+     "id": "5ac565bf-aad4-4d00-b3d2-81898c7c853b",
+     "url": "/images/products/faith-edition/w02-b.webp",
+     "alt": "Faith Edition: Weekly schedule and review",
+     "kind": "page"
+    },
+    {
+     "id": "5417efa0-2e16-433c-93bc-31b0bf6b0e47",
+     "url": "/images/products/faith-edition/d2027-01-05.webp",
+     "alt": "Faith Edition: Dated daily page for Tuesday, January 5, 2027",
+     "kind": "page"
+    },
+    {
+     "id": "b41916c2-c2f2-48c3-ad15-b6e75bc99e13",
+     "url": "/images/products/faith-edition/fa-plan.webp",
+     "alt": "Faith Edition: Bible reading plan",
+     "kind": "page"
+    },
+    {
+     "id": "03f5b10b-17e7-4d53-ac77-fb12dc94969c",
+     "url": "/images/products/faith-edition/fa-study.webp",
+     "alt": "Faith Edition: S.O.A.P. scripture study",
+     "kind": "page"
+    },
+    {
+     "id": "68854714-5c8a-48e0-b77e-8486a2afdba5",
+     "url": "/images/products/faith-edition/fa-prayer.webp",
+     "alt": "Faith Edition: Prayer journal",
+     "kind": "page"
+    },
+    {
+     "id": "eaf67fae-0c11-48b6-95e8-bffecc8f3fe8",
+     "url": "/images/products/faith-edition/fa-sermon.webp",
+     "alt": "Faith Edition: Sermon notes",
+     "kind": "page"
+    },
+    {
+     "id": "8f521eb2-9fab-4780-879d-4bd1001ad3e7",
+     "url": "/images/products/faith-edition/pd-habits.webp",
+     "alt": "Faith Edition: Habit builder",
+     "kind": "page"
+    },
+    {
+     "id": "fd81f186-b228-4407-9668-8e5780e5d333",
+     "url": "/images/products/faith-edition/m01-cal-mauve.webp",
+     "alt": "Faith Edition: monthly calendar in the Mauve colourway",
+     "kind": "page"
+    }
+   ],
+   "files": [
+    {
+     "label": "Champagne colourway"
+    },
+    {
+     "label": "Mauve colourway"
+    }
+   ],
+   "isPublished": true,
+   "sortOrder": 2
+  },
+  {
+   "id": "c9ecdc5f-37e1-410c-a553-fa5c96a282ec",
+   "slug": "complete-edition",
+   "name": "Complete Edition",
+   "tagline": "Everything, in one planner",
+   "shortDescription": "All nine life sections in one linked 2027 planner: academic, productivity, wellness, growth, faith and finance.",
+   "description": "The Complete Edition is the whole planner: every section from the Student and Faith Editions together in one file. Plan your year, months, weeks and all 365 days of 2027, then keep your studies, productivity, wellness, personal growth, faith and finances in their own linked sections.\n\nWith 685 pages and 20,254 internal links, you can move from the dashboard to any month, week, day or tracker in a tap.",
+   "categoryLabel": "All-in-one",
+   "audience": "Anyone who wants school or work, health, faith, growth and money organised in a single planner.",
+   "priceCentavos": 19900,
+   "pageCount": 685,
+   "fileFormat": "PDF (2 files: Champagne + Mauve)",
+   "orientation": "A4 portrait",
+   "compatibleApps": [
+    "Goodnotes (recommended)",
+    "Other PDF annotation apps that support internal links"
+   ],
+   "devices": "iPad or tablet with a compatible PDF annotation app. The file also opens on phones and computers for viewing.",
+   "features": [
+    "Everything in the Student and Faith Editions, in one file",
+    "685 pages across 9 life sections",
+    "365 dated daily pages and 53 weekly spreads",
+    "A seasonal quote opens every month",
+    "20,254 internal links — tap to jump anywhere",
+    "Both colourways included: Champagne and Mauve"
+   ],
+   "contents": [
+    {
+     "items": [
+      "Cover, welcome letter and how-to-use guide",
+      "Goodnotes setup page",
+      "Dashboard linking to every section",
+      "Two-page clickable table of contents",
+      "Personal information, important contacts and important dates",
+      "2027 year at a glance with every date linked",
+      "Quick access to all 53 weeks"
+     ],
+     "title": "Getting started (12 pages)"
+    },
+    {
+     "items": [
+      "2027 annual calendar (31 × 12 year planner)",
+      "Vision board",
+      "Yearly goals across 8 life areas",
+      "Life priorities",
+      "Major milestones by quarter",
+      "Important events",
+      "50-item bucket list",
+      "Yearly habit goals",
+      "Year-end reflection"
+     ],
+     "title": "Yearly planning (10 pages)"
+    },
+    {
+     "items": [
+      "12 months × 7 pages: month opener with a seasonal quote, calendar, overview (goals, priorities, deadlines, events), habit tracker, expense overview, notes & brain dump, monthly reflection",
+      "53 weekly spreads (Monday start): week overview + schedule & review",
+      "365 dated daily pages: intention, top 3 priorities, 6 am–10 pm schedule, task lists, meals & water, movement, gratitude, reflection, notes"
+     ],
+     "title": "Monthly, weekly & daily (556 pages)"
+    },
+    {
+     "items": [
+      "Academic calendar, class schedule, subject overview, professor information",
+      "Assignment, examination and laboratory requirement trackers",
+      "Practical examination tracker",
+      "Grades tracker, study timetable, study session log, reading tracker",
+      "Lecture notes log, group project tracker, research & presentation planner",
+      "Academic goals and semester review"
+     ],
+     "title": "Academic planner (18 pages)"
+    },
+    {
+     "items": [
+      "Master task list, priority matrix and Eisenhower matrix",
+      "Project planner and brain dump",
+      "Pomodoro tracker, time-blocking template, focus session tracker",
+      "Distraction log and weekly productivity review"
+     ],
+     "title": "Productivity system (11 pages)"
+    },
+    {
+     "items": [
+      "Wellness overview, workout planner, gym log, exercise tracker",
+      "Body measurement and weight trackers (optional)",
+      "Sleep tracker, water intake tracker, meal planning",
+      "Weekly wellness review and monthly health reflection"
+     ],
+     "title": "Health & fitness (12 pages, all optional)"
+    },
+    {
+     "items": [
+      "Personal vision, short-term and long-term goals",
+      "30-day habit builder, reading tracker, skills development",
+      "Personal milestones, self-reflection, monthly progress review, lessons learned"
+     ],
+     "title": "Personal development (11 pages)"
+    },
+    {
+     "items": [
+      "Bible reading plan (66 books plus the 7 deuterocanonical books)",
+      "S.O.A.P. scripture study",
+      "Prayer journal and prayer requests",
+      "Gratitude journal (one line a day)",
+      "Sermon notes, faith reflections, spiritual goals"
+     ],
+     "title": "Faith & Bible journaling (9 pages)"
+    },
+    {
+     "items": [
+      "Financial overview and monthly budget",
+      "Income and expense trackers",
+      "Savings goals, purchase wishlist, subscription tracker",
+      "Financial review and yearly savings overview",
+      "Totals are written by hand — nothing calculates automatically"
+     ],
+     "title": "Financial planner (10 pages)"
+    },
+    {
+     "items": [
+      "Lined, grid, dot-grid and blank paper",
+      "Cornell notes and meeting notes",
+      "Lecture notes",
+      "Brain dump and free-form journal pages",
+      "Undated weekly and daily planner pages"
+     ],
+     "title": "Notes & journaling (36 pages)"
+    }
+   ],
+   "instructions": "1. Download your two PDF files (Champagne and Mauve) from your download page.\n2. Save them to the Files app on your iPad (or your tablet's files).\n3. In Goodnotes, tap New › Import and choose the planner PDF.\n4. Tap any tab, date or button to jump. If a tap draws instead of jumping, switch to read-only mode, or let your Apple Pencil write and your finger tap.\n5. Keep the original files saved somewhere safe so you can re-import a fresh copy any time.",
+   "coverImage": "/images/products/complete-edition/card.webp",
+   "images": [
+    {
+     "id": "93c81b37-c22e-4a69-9acf-b1ade686daeb",
+     "url": "/images/products/complete-edition/card.webp",
+     "alt": "Complete Edition: dashboard page in front of the cover, on two tablets",
+     "kind": "cover"
+    },
+    {
+     "id": "2e974fb2-ba30-4e67-accb-3ce77607b67a",
+     "url": "/images/products/complete-edition/cover.webp",
+     "alt": "Complete Edition covers in the Champagne and Mauve colourways on two tablets",
+     "kind": "cover"
+    },
+    {
+     "id": "a2ff0f9a-1e83-43b9-b902-f465cd414ac3",
+     "url": "/images/products/complete-edition/device-calendar.webp",
+     "alt": "Complete Edition January monthly calendar on a tablet",
+     "kind": "device"
+    },
+    {
+     "id": "a1d046f6-07e2-453c-9aeb-aa46c9e08522",
+     "url": "/images/products/complete-edition/device-daily-mauve.webp",
+     "alt": "Complete Edition daily page in the Mauve colourway on a tablet",
+     "kind": "device"
+    },
+    {
+     "id": "c9dc0941-7d06-4010-b2f1-32e219f79573",
+     "url": "/images/products/complete-edition/dashboard.webp",
+     "alt": "Complete Edition: Dashboard with links to every section",
+     "kind": "page"
+    },
+    {
+     "id": "896c1469-c116-4c63-88ad-49db51b25023",
+     "url": "/images/products/complete-edition/m02-div.webp",
+     "alt": "Complete Edition: Month opener with the February quote",
+     "kind": "page"
+    },
+    {
+     "id": "bafa0adb-46a3-4ac7-ad74-8741c021ca0c",
+     "url": "/images/products/complete-edition/m01-ovw.webp",
+     "alt": "Complete Edition: Monthly overview: goals, priorities, deadlines and events",
+     "kind": "page"
+    },
+    {
+     "id": "7e308178-e739-42cd-9a65-02c6b420a8e5",
+     "url": "/images/products/complete-edition/w02-a.webp",
+     "alt": "Complete Edition: Weekly overview with priorities, tasks and reminders",
+     "kind": "page"
+    },
+    {
+     "id": "c83fb63f-fbf3-49e0-be13-06e5c1d35bc9",
+     "url": "/images/products/complete-edition/w02-b.webp",
+     "alt": "Complete Edition: Weekly schedule and review",
+     "kind": "page"
+    },
+    {
+     "id": "0807d917-a5a0-4fa7-990d-527a5ec3a189",
+     "url": "/images/products/complete-edition/d2027-01-05.webp",
+     "alt": "Complete Edition: Dated daily page for Tuesday, January 5, 2027",
+     "kind": "page"
+    },
+    {
+     "id": "433d2d12-7b2e-495d-aec8-bbefbe58eb8f",
+     "url": "/images/products/complete-edition/y-vision.webp",
+     "alt": "Complete Edition: Vision board",
+     "kind": "page"
+    },
+    {
+     "id": "0fed6f90-a373-41a6-9a8b-4371b30b9a3e",
+     "url": "/images/products/complete-edition/ac-schedule.webp",
+     "alt": "Complete Edition: Class schedule",
+     "kind": "page"
+    },
+    {
+     "id": "6cbe24fa-6de9-4f6f-bfda-1a912b85cb70",
+     "url": "/images/products/complete-edition/fa-plan.webp",
+     "alt": "Complete Edition: Bible reading plan",
+     "kind": "page"
+    },
+    {
+     "id": "ee92411f-81d5-406a-bc14-3d10ed166618",
+     "url": "/images/products/complete-edition/pd-habits.webp",
+     "alt": "Complete Edition: Habit builder",
+     "kind": "page"
+    },
+    {
+     "id": "73bc0aa9-b742-42d8-8e80-f6a9ed14886b",
+     "url": "/images/products/complete-edition/he-water.webp",
+     "alt": "Complete Edition: Water intake tracker",
+     "kind": "page"
+    },
+    {
+     "id": "19497d31-ceb1-47ef-be3c-3addc3dabaa4",
+     "url": "/images/products/complete-edition/fi-budget.webp",
+     "alt": "Complete Edition: Monthly budget",
+     "kind": "page"
+    },
+    {
+     "id": "2c291169-44ad-4812-9246-7408e9255b43",
+     "url": "/images/products/complete-edition/m01-cal-mauve.webp",
+     "alt": "Complete Edition: monthly calendar in the Mauve colourway",
+     "kind": "page"
+    }
+   ],
+   "files": [
+    {
+     "label": "Champagne colourway"
+    },
+    {
+     "label": "Mauve colourway"
+    }
+   ],
+   "isPublished": true,
+   "sortOrder": 3
+  }
+ ],
+ "bundles": [
+  {
+   "id": "09d71fd0-13b5-4195-9534-e0d53a0999f6",
+   "slug": "complete-collection",
+   "name": "The Complete Collection",
+   "tagline": "All three editions, both colourways",
+   "description": "Get the Student, Faith and Complete Editions together — six PDF files in total, each edition in both the Champagne and Mauve colourways. Ideal if you like focused planners for different parts of life, or want every layout to choose from.",
+   "priceCentavos": 34900,
+   "coverImage": "/images/products/complete-collection/cover.webp",
+   "productIds": [
+    "93be9f12-58be-44b0-bb8a-530f0c34257f",
+    "1eb3a9fe-97e3-485d-9b5b-98e5e518420d",
+    "c9ecdc5f-37e1-410c-a553-fa5c96a282ec"
+   ],
+   "isActive": true,
+   "sortOrder": 1
+  }
+ ],
+ "settings": {
+  "brand": {
+   "name": "The Complete Life Planner",
+   "tagline": "A Digital Planning Experience"
+  },
+  "instagram": {
+   "handle": "@supnetgenghis",
+   "url": "https://instagram.com/supnetgenghis",
+   "is_placeholder": false
+  },
+  "contact": {
+   "email": "philtostrophysupnet@gmail.com",
+   "is_placeholder": false
+  },
+  "payment": {
+   "method": "qrph",
+   "label": "QR Ph",
+   "account_name": "",
+   "qr_image_url": "",
+   "instructions": "",
+   "is_placeholder": true
+  },
+  "gallery": {
+   "images": [
+    {
+     "alt": "Complete Edition: Monthly calendar",
+     "url": "/images/site/gallery-complete-champagne-m01-cal.webp"
+    },
+    {
+     "alt": "Complete Edition: Weekly overview",
+     "url": "/images/site/gallery-complete-champagne-w02-a.webp"
+    },
+    {
+     "alt": "Complete Edition: Daily page in Mauve",
+     "url": "/images/site/gallery-complete-mauve-d2027-01-05.webp"
+    },
+    {
+     "alt": "Student Edition: Class schedule",
+     "url": "/images/site/gallery-student-champagne-ac-schedule.webp"
+    },
+    {
+     "alt": "Faith Edition: Bible reading plan",
+     "url": "/images/site/gallery-faith-champagne-fa-plan.webp"
+    },
+    {
+     "alt": "Complete Edition: June opener with quote",
+     "url": "/images/site/gallery-complete-champagne-m06-div.webp"
+    },
+    {
+     "alt": "Complete Edition: Habit builder",
+     "url": "/images/site/gallery-complete-champagne-pd-habits.webp"
+    },
+    {
+     "alt": "Complete Edition: Monthly overview in Mauve",
+     "url": "/images/site/gallery-complete-mauve-m01-ovw.webp"
+    }
+   ]
+  },
+  "testimonials": {
+   "items": []
+  }
+ }
+}
